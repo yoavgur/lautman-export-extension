@@ -501,7 +501,7 @@ const exportLatuman = () => {
   downloadFile(output)
 }
 
-const printDiv = document.getElementById("goToPrint")
+const printDiv = document.getElementById("optimizeButtons")
 const button = document.createElement("button");
 const buttonText = document.createTextNode("גרסה ללאוטמן")
 button.appendChild(buttonText);
