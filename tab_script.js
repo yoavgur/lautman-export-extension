@@ -501,16 +501,16 @@ const exportLatuman = () => {
   downloadFile(output)
 }
 
-const printDiv = document.getElementById("goToPrint")
-const button = document.createElement("button");
-const buttonText = document.createTextNode("גרסה ללאוטמן")
-button.appendChild(buttonText);
-button.style.marginRight = "5px"
-button.setAttribute("class", "btn btn-info")
-button.addEventListener("click", exportLatuman)
+const btnGroup = document.getElementById("optimizeBtnGroup");
+if (btnGroup) {
+  const button = document.createElement("button");
+  button.textContent = "גרסה ללאוטמן";
+  button.className = "btn btn-info";
+  button.style.marginRight = "5px";
+  button.addEventListener("click", exportLatuman);
 
-setTimeout(() => {
-    printDiv.appendChild(button);
-}, 300);
-
+  btnGroup.appendChild(button);
+} else {
+  console.warn("optimizeBtnGroup not found");
+}
 
